@@ -1,4 +1,4 @@
-##alice/alice as Host
+## alice/alice as Host
 
 **Please select the login type as Host in the dropdown list, to login as a host**
 
