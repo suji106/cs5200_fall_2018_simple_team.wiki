@@ -1,5 +1,5 @@
    
-## Domain Object Search
+## Searching Domain Objects
 
 1. You can either login or continue as an anonymous user
 2. On the home page you can find all the movies posted in this platform and you can search for movies with specific languages, genres, or cast. Use space in between any number of filters you would like to include.
