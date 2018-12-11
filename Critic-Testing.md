@@ -1,4 +1,4 @@
-## charlie/charlie as Critic
+## bob/bob as Critic
 
 **Please select the login type as Critic in the dropdown list, to login as a critic**
 
