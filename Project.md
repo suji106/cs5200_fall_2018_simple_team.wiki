@@ -16,7 +16,7 @@ Domain Objects:
 4.Application: participant or critic can post an application to attend screening or conduct screenings respectively
 
 Potential Users:
-1.Host: who will add the movie to the database and write is initial review
+1.Host: who will add the movie to be reviewed
 2.critic: Who will hold and event to arrange a debate on a movie:
 3.participant: who will attend the event to participate in the debate
 
