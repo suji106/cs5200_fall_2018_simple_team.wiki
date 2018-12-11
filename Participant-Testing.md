@@ -1,4 +1,4 @@
-## bob/bob as Participant
+## charlie/charlie as Participant
 
 **Please select the login type as a a participant in the dropdown list, to login as Participant**
 
